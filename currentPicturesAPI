@@ -1,11 +1,11 @@
 {
-    "air_time": "2026-11-25",
+    "air_time": "2026-12-02",
     "album": {
-        "photolink": "https://www.dropbox.com/scl/fi/cb2050vcpelbev7olev8w/album.jpg?rlkey=x173xvr6vgm0ktgxz9bs8iduz&st=stftahyx&raw=1",
-        "description": "Howlin' Rain"
+        "photolink": "https://www.dropbox.com/scl/fi/3aa0d35sotnzqb7assgx2/question-album.jpg?rlkey=h7f7z1l49dkxrzmhodtby0qsw&st=2r6cuv2e&raw=1",
+        "description": "album"
     },
     "picture": {
-        "photolink": "https://www.dropbox.com/scl/fi/1rqo84jqlgp3qb3zrxxih/picture.jpg?rlkey=rjc7si752osx64s0x2vx447ar&st=jjvldcxq&raw=1",
-        "description": "Diego Rivera"
+        "photolink": "https://www.dropbox.com/scl/fi/82g1zkkuzy2rokuzxefbr/question-painting.jpg?rlkey=nif5szp7gvpgeasv2cditztgx&st=ntmqslld&raw=1",
+        "description": "picture"
     }
 }
