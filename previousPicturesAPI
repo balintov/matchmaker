@@ -1,6 +1,39 @@
 {"1": {
         "months": {
+          "2_December": {
+            "7": {
+                "episode": "",
+                "episode_date": "2026-12-02",
+                "mm_extract": false,
+                "album": {
+                    "photolink": "https://www.dropbox.com/scl/fi/e7ee48lkw0x20b6djx57p/album.jpg?rlkey=aknxgpfgj5090c8svnjxdtcry&st=nin91y1f&raw=1",
+                    "description": "Arosa",
+                    "song": "Arosa",
+                    "spotifylink": ""
+                },
+                "picture": {
+                    "photolink": "https://www.dropbox.com/scl/fi/2sj95tymqaxih8ow7oj2n/picture.jpg?rlkey=8mli8f3qbxfjnypu5v6vkq7ke&st=pmmgykn9&raw=1",
+                    "description": "Matisse"
+                }
+            }
+
+          },
           "3_November": {
+            "4": {
+                "episode": "",
+                "episode_date": "2026-11-25",
+                "mm_extract": false,
+                "album": {
+                    "photolink": "https://www.dropbox.com/scl/fi/cb2050vcpelbev7olev8w/album.jpg?rlkey=x173xvr6vgm0ktgxz9bs8iduz&st=stftahyx&raw=1",
+                    "description": "Howlin' Rain",
+                    "song": "Howlin' Rain",
+                    "spotifylink": ""
+                },
+                "picture": {
+                    "photolink": "https://www.dropbox.com/scl/fi/1rqo84jqlgp3qb3zrxxih/picture.jpg?rlkey=rjc7si752osx64s0x2vx447ar&st=jjvldcxq&raw=1",
+                    "description": "Diego Rivera"
+                }
+            },
             "5": {
                 "episode": "",
                 "episode_date": "2026-11-18",
