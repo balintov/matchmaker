@@ -1,6 +1,36 @@
 {"1": {
         "months": {
           "2_December": {
+            "5": {
+                "episode": "",
+                "episode_date": "2026-12-16",
+                "mm_extract": false,
+                "album": {
+                    "photolink": "https://www.dropbox.com/scl/fi/anveb985gntuns47advn9/album.jpg?rlkey=e35f03me92oro3aoiawqvel7w&st=w93qhvb6&raw=1",
+                    "description": "Taftir",
+                    "song": "Taftir",
+                    "spotifylink": ""
+                },
+                "picture": {
+                    "photolink": "https://www.dropbox.com/scl/fi/h3d5v8hoq2moyoj7glfxy/picture.jpg?rlkey=t3gie5jbdsmqvq8vbem0ekscs&st=t0bqdkc1&raw=1",
+                    "description": "Hilma af Klint"
+                }
+            },
+            "6": {
+                "episode": "",
+                "episode_date": "2026-12-09",
+                "mm_extract": false,
+                "album": {
+                    "photolink": "https://www.dropbox.com/scl/fi/sl9fdngtinpuj7sbez7sd/album.jpg?rlkey=njuupjdv4we3e65bxbbts6xyz&st=v1cpsj3o&raw=1",
+                    "description": "Ham Music",
+                    "song": "Ham Music",
+                    "spotifylink": ""
+                },
+                "picture": {
+                    "photolink": "https://www.dropbox.com/scl/fi/iks9bcf0vfjexadgz4zyk/picture.png?rlkey=79nu4q2jtb2x8o9crh535o8sa&st=xrw5roj8&raw=1",
+                    "description": "Champeta Wayne Thiebaud"
+                }
+            },
             "7": {
                 "episode": "",
                 "episode_date": "2026-12-02",
