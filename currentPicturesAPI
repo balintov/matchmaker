@@ -1,11 +1,11 @@
 {
-    "air_time": "2026-12-16",
+    "air_time": "2027-01-05",
     "album": {
-        "photolink": "https://www.dropbox.com/scl/fi/anveb985gntuns47advn9/album.jpg?rlkey=e35f03me92oro3aoiawqvel7w&st=w93qhvb6&raw=1",
-        "description": "Taftir"
+        "photolink": "https://www.dropbox.com/scl/fi/3aa0d35sotnzqb7assgx2/question-album.jpg?rlkey=h7f7z1l49dkxrzmhodtby0qsw&st=2r6cuv2e&raw=1",
+        "description": "album"
     },
     "picture": {
-        "photolink": "https://www.dropbox.com/scl/fi/h3d5v8hoq2moyoj7glfxy/picture.jpg?rlkey=t3gie5jbdsmqvq8vbem0ekscs&st=t0bqdkc1&raw=1",
-        "description": "Hilma af Klint"
+        "photolink": "https://www.dropbox.com/scl/fi/82g1zkkuzy2rokuzxefbr/question-painting.jpg?rlkey=nif5szp7gvpgeasv2cditztgx&st=ntmqslld&raw=1",
+        "description": "picture"
     }
 }
